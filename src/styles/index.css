@@ -9,3 +9,6 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+body{
+    background-color: rgb(126, 126, 126);
+}
